@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description"
+    content="CM Creativo - Agencia de marketing digital. Gestión de redes, contenido creativo y campañas que convierten. Desde 2013." />
+  <title>CM Creativo — Marketing Digital</title>
+  <style>
+    :root {
+      --bg: #dd8e16;
+      --card: #0b1220;
+      --accent: #6d28d9;
+      --accent2: #06b6d4;
+      --muted: #9ca3af;
+      --glass: rgba(255, 255, 255, 0.04);
+      --radius: 18px;
+      --maxw: 1100px;
+      color: #e6eef8;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    body {
+      margin: 0;
+      background: linear-gradient(180deg, #071026 0%, #071827 100%);
+      color: var(--bg);
+      -webkit-font-smoothing: antialiased
+    }
+
+    .wrap {
+      max-width: var(--maxw);
+      margin: 28px auto;
+      padding: 28px
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 20px
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px
+    }
+
+    .logo {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      box-shadow: 0 6px 18px rgba(13, 42, 84, 0.6)
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 18px;
+      color: white
+    }
+
+    nav a {
+      color: rgba(255, 255, 255, 0.85);
+      text-decoration: none;
+      margin-left: 14px;
+      font-size: 14px
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      align-items: center;
+      padding: 30px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.03), transparent);
+      border-radius: var(--radius)
+    }
+
+    .lead {
+      font-size: 28px;
+      line-height: 1.05;
+      margin: 0
+    }
+
+    .lead .accent {
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      font-weight: 800
+    }
+
+    .sub {
+      color: var(--muted);
+      margin-top: 10px
+    }
+
+    .ctas {
+      margin-top: 16px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: white;
+      color: #071022;
+      text-decoration: none;
+      font-weight: 700
+    }
+
+    .btn.ghost {
+      background: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      color: var(--muted)
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-top: 18px
+    }
+
+    .card {
+      background: var(--glass);
+      padding: 14px;
+      border-radius: 12px
+    }
+
+    .section {
+      margin-top: 34px
+    }
+
+    h2 {
+      color: white;
+      margin: 0 0 8px 0
+    }
+
+    p.lead-muted {
+      color: var(--muted);
+      margin: 0 0 14px 0
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px
+    }
+
+    .feature {
+      background: rgba(255, 255, 255, 0.02);
+      padding: 12px;
+      border-radius: 10px
+    }
+
+    .kpis {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap
+    }
+
+    .kpi {
+      background: linear-gradient(90deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.01));
+      padding: 18px;
+      border-radius: 12px;
+      min-width: 160px;
+      text-align: center
+    }
+
+    .plans {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px
+    }
+
+    .plan {
+      background: rgba(255, 255, 255, 0.03);
+      padding: 16px;
+      border-radius: 12px
+    }
+
+    .contact {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px
+    }
+
+    .input,
+    textarea {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.04);
+      background: transparent;
+      color: white
+    }
+
+    footer {
+      margin-top: 30px;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+      padding: 18px
+    }
+
+    @media(min-width:860px) {
+      .hero {
+        grid-template-columns: 1fr 420px
+      }
+
+      .contact {
+        grid-template-columns: 1fr 380px
+      }
+    }
+
+    .muted {
+      color: var(--muted)
+    }
+
+    .small {
+      font-size: 13px;
+      color: var(--muted)
+    }
+
+    .check {
+      display: inline-block;
+      width: 18px;
+      height: 18px;
+      border-radius: 6px;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      margin-right: 8px;
+      vertical-align: middle
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap" role="main">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1>CM Creativo</h1>
+          <div class="small">Marketing digital desde 2013</div>
+        </div>
+      </div>
+      <nav aria-label="Menú principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#casos">Resultados</a>
+        <a href="#planes">Planes</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <div
+          style="display:inline-block;background:rgba(255,255,255,0.04);padding:6px 10px;border-radius:999px;font-weight:700;font-size:12px;color:#fff">
+          Agencia de alto impacto</div>
+        <h2 id="hero-title" class="lead">Hacemos que tu marca <span class="accent">sea vista, recordada y elegida</span>
+        </h2>
+        <p class="sub">Desde 2013 transformamos ideas en estrategias digitales: gestión de redes, contenido creativo y
+          campañas orientadas a ventas.</p>
+        <div class="ctas">
+          <a class="btn"
+            href="https://wa.me/5491136553328?text=Hola%20CM%20Creativo%20%F0%9F%91%8B%20Quiero%20una%20asesor%C3%ADa%20gratuita"
+            target="_blank" rel="noreferrer">📲 Agendar asesoría</a>
+          <a class="btn ghost" href="#servicios">Ver servicios</a>
+        </div>
+
+        <div class="cards">
+          <div class="card"><strong>Campañas</strong>
+            <div class="small muted">Anuncios centrados en ROI y segmentación.</div>
+          </div>
+          <div class="card"><strong>Métricas</strong>
+            <div class="small muted">Reportes claros y optimización continua.</div>
+          </div>
+          <div class="card"><strong>Contenido</strong>
+            <div class="small muted">Creatividad que conecta.</div>
+          </div>
+          <div class="card"><strong>Presencia</strong>
+            <div class="small muted">Instagram, Facebook, TikTok y más.</div>
+          </div>
+        </div>
+      </div>
+
+      <aside
+        style="padding:18px;border-radius:14px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);">
+        <h3 style="margin:0 0 8px 0">¿Querés resultados reales?</h3>
+        <p class="small muted">Consultoría rápida, diagnóstico 360° y plan de acción en 48 horas.</p>
+        <div style="margin-top:12px">
+          <a class="btn" href="mailto:CmCreativo@hotmail.com?subject=Consulta%20desde%20la%20web%20-%20CM%20Creativo">✉️
+            Enviar email</a>
+        </div>
+      </aside>
+    </section>
+
+    <section id="servicios" class="section" aria-labelledby="servicios-title">
+      <h2 id="servicios-title">Servicios</h2>
+      <p class="lead-muted">Estrategias personalizadas para crecer con eficiencia.</p>
+      <div class="features" role="list">
+        <div class="feature">
+          <div class="check" aria-hidden="true"></div><strong>Publicidad online</strong>
+          <div class="small muted">Meta Ads, Google Ads y embudos.</div>
+        </div>
+        <div class="feature">
+          <div class="check" aria-hidden="true"></div><strong>Gestión de redes</strong>
+          <div class="small muted">Community management y calendario.</div>
+        </div>
+        <div class="feature">
+          <div class="check" aria-hidden="true"></div><strong>Contenido creativo</strong>
+          <div class="small muted">Reels, carruseles y copies.</div>
+        </div>
+        <div class="feature">
+          <div class="check" aria-hidden="true"></div><strong>Analítica</strong>
+          <div class="small muted">KPIs, A/B y optimización.</div>
+        </div>
+        <div class="feature">
+          <div class="check" aria-hidden="true"></div><strong>Captación de leads</strong>
+          <div class="small muted">Landing pages y automatizaciones.</div>
+        </div>
+        <div class="feature">
+          <div class="check" aria-hidden="true"></div><strong>Consultoría</strong>
+          <div class="small muted">Diagnóstico y roadmap mensual.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="casos" class="section" aria-labelledby="casos-title">
+      <h2 id="casos-title">Resultados que hablan</h2>
+      <p class="lead-muted">Algunos logros recientes con pymes y emprendedores.</p>
+      <div class="kpis">
+        <div class="kpi">
+          <div style="font-weight:800;font-size:22px;color:#fff">+220%</div>
+          <div class="small muted">Alcance en 90 días</div>
+        </div>
+        <div class="kpi">
+          <div style="font-weight:800;font-size:22px;color:#fff">3.2x</div>
+          <div class="small muted">ROAS campañas</div>
+        </div>
+        <div class="kpi">
+          <div style="font-weight:800;font-size:22px;color:#fff">-35%</div>
+          <div class="small muted">Costo por lead</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="planes" class="section" aria-labelledby="planes-title">
+      <h2 id="planes-title">Planes</h2>
+      <p class="lead-muted">Elegí según tu etapa. Todos incluyen reporte mensual.</p>
+      <div class="plans">
+        <div class="plan"><strong>Inicial</strong>
+          <div class="small muted">2 redes • 8 piezas/mes • 1 campaña básica</div>
+          <div style="margin-top:12px"><a class="btn"
+              href="https://wa.me/5491136553328?text=Quiero%20el%20plan%20Inicial">Empezar</a></div>
+        </div>
+        <div class="plan"><strong>Crecimiento</strong>
+          <div class="small muted">3 redes • 12 piezas/mes • 2 campañas</div>
+          <div style="margin-top:12px"><a class="btn"
+              href="https://wa.me/5491136553328?text=Quiero%20el%20plan%20Crecimiento">Escalar</a></div>
+        </div>
+        <div class="plan"><strong>Pro</strong>
+          <div class="small muted">4 redes • 16+ piezas/mes • 3 campañas full funnel</div>
+          <div style="margin-top:12px"><a class="btn"
+              href="https://wa.me/5491136553328?text=Quiero%20el%20plan%20Pro">Quiero resultados</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section" aria-labelledby="contacto-title">
+      <h2 id="contacto-title">Contacto</h2>
+      <p class="lead-muted">Agendá una consulta gratuita y recibí una propuesta a medida.</p>
+
+      <div class="contact">
+        <form onsubmit="return enviarWhatsApp()"
+          style="background:rgba(255,255,255,0.02);padding:14px;border-radius:12px;">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+            <input id="nombre" class="input" placeholder="Tu nombre" required />
+            <input id="telefono" class="input" placeholder="Teléfono (ej: 11 3655 3328)" />
+          </div>
+          <div style="margin-top:10px">
+            <input id="email" class="input" type="email" placeholder="tu@correo.com" />
+          </div>
+          <div style="margin-top:10px">
+            <textarea id="mensaje" class="input" rows="5"
+              placeholder="Contanos sobre tu negocio y objetivos"></textarea>
+          </div>
+          <div style="margin-top:10px;display:flex;gap:10px">
+            <button class="btn" type="submit">Enviar por WhatsApp</button>
+            <a class="btn ghost"
+              href="mailto:CmCreativo@hotmail.com?subject=Consulta%20desde%20la%20web%20-%20CM%20Creativo"
+              target="_blank" rel="noreferrer">Enviar por email</a>
+          </div>
+        </form>
+
+        <div style="padding:14px;border-radius:12px;background:rgba(255,255,255,0.01);">
+          <h4 style="margin:0 0 6px 0">Contacto directo</h4>
+          <div class="small muted">Merlo, San Luis • Atendemos Argentina y LATAM</div>
+          <div style="margin-top:10px"><strong>WhatsApp:</strong> <a class="small" href="https://wa.me/5491136553328"
+              target="_blank" rel="noreferrer">+54 9 11 3655-3328</a></div>
+          <div style="margin-top:6px"><strong>Email:</strong> <a class="small"
+              href="mailto:CmCreativo@hotmail.com">CmCreativo@hotmail.com</a></div>
+          <div style="margin-top:12px">
+            <div class="small muted"><span class="check" aria-hidden="true"></span>Estrategias a medida</div>
+            <div class="small muted" style="margin-top:6px"><span class="check" aria-hidden="true"></span>Creatividad +
+              performance</div>
+            <div class="small muted" style="margin-top:6px"><span class="check" aria-hidden="true"></span>Reportes
+              claros</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © 2025 CM Creativo — Marketing Digital. - Desde el 2013. -
+    </footer>
+  </div>
+
+  <script>
+    function enviarWhatsApp() {
+      var nombre = encodeURIComponent(document.getElementById('nombre').value || '[Nombre]');
+      var telefono = encodeURIComponent(document.getElementById('telefono').value || '');
+      var email = encodeURIComponent(document.getElementById('email').value || '');
+      var mensaje = encodeURIComponent(document.getElementById('mensaje').value || 'Me interesa una asesoría gratuita');
+      var text = 'Hola CM Creativo 👋%0A' + 'Soy: ' + nombre + '%0A' + 'Tel: ' + telefono + '%0A' + 'Email: ' + email + '%0A' + 'Mensaje: ' + mensaje;
+      var url = 'https://wa.me/5491136553328?text=' + text;
+      window.open(url, '_blank');
+      return false;
+    }
+  </script>
+</body>
+
+</html>
